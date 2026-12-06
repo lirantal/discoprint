@@ -387,6 +387,12 @@ they're thin wrappers with no logic worth mocking `process.exit` for.
   dev environments). [src/musicbrainz.ts](src/musicbrainz.ts) retries a `503`
   with exponential backoff (5 attempts by default) before giving up.
 
+## Screenshots
+
+More screenshots examples of Discoprint in action:
+
+<img width="1323" height="774" alt="jev-discoprint-2" src="https://github.com/user-attachments/assets/80fda3f2-f4e3-4b37-8efc-78f024df4efb" />
+
 ## Contributing
 
 Please consult [CONTRIBUTING](./CONTRIBUTING.md) for guidelines on contributing to this project.
