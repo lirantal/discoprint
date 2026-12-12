@@ -57,7 +57,7 @@ https://github.com/user-attachments/assets/34cc8af4-c58e-48e4-9b8f-de66e1fe69b5
 
 ### API key
 
-Classifying needs a [TypeSafe](https://console.typesafe.ai/keys) API key (Jev). If
+Classifying needs a [TypeSafe](https://typesafe.ai) API key (Jev). If
 `TYPESAFE_API_KEY` isn't set — in your shell, a `.env` in the current directory, or wherever
 else your environment normally sources it from — the CLI prompts for it interactively (masked,
 like a password) and uses it for that run only; it's never written to disk. To skip the prompt
@@ -127,7 +127,7 @@ followed by the same final dashboard instead.
 
 1. **[MusicBrainz](https://musicbrainz.org/doc/MusicBrainz_API)** — free, keyless — resolves the artist name
    to an ID and pulls their full album/EP discography with release dates.
-2. **[lrclib.net](https://lrclib.net/docs)** — free, keyless, community lyrics database — fetches plain lyrics
+2. **lrclib.net** — free, keyless, community lyrics database — fetches plain lyrics
    per track. Tracks with no match are skipped (recorded in `*-skipped.json`).
 3. **Jev** classifies each song against 5 atomic questions, batched into a single
    `systemOne` call per track (see [Classifiers](#classifiers) below).
